@@ -1,0 +1,20 @@
+{
+  "name": "swe-project-6-event-planner-backend-sanaauzuri",
+  "version": "1.0.0",
+  "description": "In a professional setting, a backend engineer receives a **spec** — a database schema, an API contract, and access to existing code that uses the same patterns — and is expected to build a server that satisfies it. They don't get step-by-step instructions. They read the spec, study the codebase, and figure out how to connect the pieces.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sanaauzuri/swe-project-6-event-planner-backend-sanaauzuri.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sanaauzuri/swe-project-6-event-planner-backend-sanaauzuri/issues"
+  },
+  "homepage": "https://github.com/sanaauzuri/swe-project-6-event-planner-backend-sanaauzuri#readme"
+}
